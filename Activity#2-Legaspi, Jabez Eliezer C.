@@ -1,0 +1,36 @@
+<?php
+
+// My nickname is Jabez
+
+/*
+Name: Jabez Legaspi
+Age: 20
+Address: Malolos, Bulacan
+Hobbies: Playing guitar
+Dream Job: Police/Military
+Course: Information System
+School: Bulacan Polytechnic College
+*/
+
+$me = array(
+    "name" => "Jabez Legaspi",
+    "age" => 20,
+    "address" => "Malolos, Bulacan",
+    "hobbies" => "Playing guitar",
+    "dream_job" => "Police/Military",
+    "course" => "Information System",
+    "school" => "Bulacan Polytechnic College"
+);
+
+echo "<h1>My Basic Information</h1>";
+echo "<p>Name: " . $me["name"] . "</p>";
+echo "<p>Age: " . $me["age"] . "</p>";
+echo "<p>Address: " . $me["address"] . "</p>";
+echo "<p>Hobbies: " . $me["hobbies"] . "</p>";
+echo "<p>Dream Job: " . $me["dream_job"] . "</p>";
+echo "<p>Course: " . $me["course"] . "</p>";
+echo "<p>School: " . $me["school"] . "</p>";
+
+print "I am " . $me["name"] . ", a " . $me["course"] . " student of " . $me["school"] . ".";
+
+?>
